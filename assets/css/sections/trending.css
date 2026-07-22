@@ -1,0 +1,86 @@
+.trending {
+    padding: 120px 0;
+}
+
+.trending-grid {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 30px;
+
+}
+
+.trend-big,
+.trend-small {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+}
+
+.trend-big {
+
+    height: 520px;
+
+}
+
+.trend-small {
+
+    height: 245px;
+
+}
+
+.trend-big img,
+.trend-small img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .6s;
+
+}
+
+.trend-big:hover img,
+.trend-small:hover img {
+
+    transform: scale(1.08);
+
+}
+
+.trend-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    padding: 40px;
+
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, .65));
+
+    color: #fff;
+
+}
+
+.trend-overlay h3 {
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+
+}

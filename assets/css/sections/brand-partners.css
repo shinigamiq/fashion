@@ -1,0 +1,53 @@
+.brands {
+
+    padding: 100px 0;
+
+    overflow: hidden;
+
+}
+
+.brands-slider {
+
+    overflow: hidden;
+
+    width: 100%;
+
+    margin-top: 60px;
+
+}
+
+.brands-track {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 80px;
+
+    width: max-content;
+
+}
+
+.brands-track img {
+
+    width: 140px;
+
+    flex-shrink: 0;
+
+    opacity: .6;
+
+    filter: grayscale(100%);
+
+    transition: .3s;
+
+}
+
+.brands-track img:hover {
+
+    opacity: 1;
+
+    filter: none;
+
+    transform: scale(1.1);
+
+}

@@ -1,0 +1,439 @@
+/*==============================
+            HERO
+===============================*/
+
+.hero {
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.hero-container {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+
+}
+
+/*==============================
+        LEFT SIDE
+===============================*/
+
+.hero-tag {
+
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    border-radius: 50px;
+
+    background: #eefaf8;
+
+    color: #00a991;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+
+}
+
+.hero-content h1 {
+
+    font-size: 64px;
+
+    line-height: 1.1;
+
+    font-weight: 700;
+
+    color: #1d1d1d;
+
+    margin-bottom: 25px;
+
+}
+
+.hero-content p {
+
+    max-width: 520px;
+
+    line-height: 1.8;
+
+    color: #666;
+
+    margin-bottom: 35px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 20px;
+
+    margin-bottom: 35px;
+
+}
+
+.btn-outline {
+
+    padding: 15px 34px;
+
+    border: 2px solid #111;
+
+    border-radius: 50px;
+
+    transition: .3s;
+
+}
+
+.btn-outline:hover {
+
+    background: #111;
+
+    color: #fff;
+
+}
+
+.hero-rating {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.stars {
+
+    color: #FFC107;
+
+    font-size: 20px;
+
+}
+
+/*==============================
+        RIGHT SIDE
+===============================*/
+
+.hero-image {
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.hero-circle {
+
+    position: absolute;
+
+    width: 550px;
+
+    height: 550px;
+
+    border-radius: 50%;
+
+    background: #eefaf8;
+
+}
+
+.main-image {
+
+    position: relative;
+
+    width: 450px;
+
+    z-index: 2;
+
+}
+
+.floating-card {
+
+    position: absolute;
+
+    z-index: 3;
+
+    background: #fff;
+
+    padding: 18px 24px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12);
+
+}
+
+.sale-card {
+
+    top: 60px;
+
+    right: 10px;
+
+}
+
+.shipping-card {
+
+    bottom: 70px;
+
+    left: 0;
+
+}
+
+.sale-card h4 {
+
+    color: #00a991;
+
+    font-size: 22px;
+
+}
+
+.sale-card p {
+
+    margin-top: 5px;
+
+    color: #777;
+
+}
+
+
+.main-image {
+    width: 320px;
+    height: auto;
+}
+
+
+
+/* BUYER CARD */
+
+.buyer-card {
+
+    position: absolute;
+
+    top: 40px;
+    left: -20px;
+
+    width: 170px;
+
+    padding: 14px;
+
+    background: #fff;
+
+    border-radius: 18px;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .12);
+
+    z-index: 5;
+
+}
+
+.buyer-card h3 {
+
+    margin-bottom: 20px;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+}
+
+.buyer {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #ececec;
+
+}
+
+.buyer:last-child {
+
+    border: none;
+
+}
+
+.avatar {
+
+    width: 34px;
+
+    height: 34px;
+
+    border-radius: 50%;
+
+    background: #ddd;
+
+}
+
+.buyer h4 {
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+.buyer p {
+
+    font-size: 12px;
+
+    color: #999;
+
+}
+
+
+
+
+
+
+@keyframes floatCard {
+
+    0% {
+
+        transform: translateY(0px);
+
+    }
+
+    50% {
+
+        transform: translateY(-15px);
+
+    }
+
+    100% {
+
+        transform: translateY(0px);
+
+    }
+
+}
+
+.buyer-card {
+
+    animation: floatCard 6s ease-in-out infinite;
+
+}
+
+
+
+
+
+
+
+@media (max-width:768px) {
+
+    .hero-container {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+    .hero-image {
+
+        margin-top: 40px;
+
+    }
+
+    .hero-circle {
+
+        width: 340px;
+        height: 340px;
+
+    }
+
+    .main-image {
+
+        width: 220px;
+
+    }
+
+    .buyer-card {
+
+        top: 40px;
+
+        left: -10px;
+
+        width: 170px;
+
+        padding: 15px;
+
+        transform: none;
+
+    }
+
+    .buyer-card h3 {
+
+        font-size: 18px;
+
+    }
+
+    .buyer {
+
+        gap: 8px;
+
+    }
+
+    .buyer h4 {
+
+        font-size: 12px;
+
+    }
+
+    .buyer p {
+
+        font-size: 10px;
+
+    }
+
+    .sale-card {
+
+        top: 30px;
+
+        right: -5px;
+
+        transform: scale(.8);
+
+    }
+
+    .shipping-card {
+
+        left: 50%;
+
+        bottom: 10px;
+
+        transform: translateX(-50%) scale(.8);
+
+    }
+
+}
+
+
+
+
+@media (max-width:768px) {
+
+    .buyer-card {
+
+        width: 125px;
+
+        padding: 12px;
+
+        transform: scale(.85);
+
+        transform-origin: top left;
+
+    }
+
+}

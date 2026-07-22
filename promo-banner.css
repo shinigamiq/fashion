@@ -1,0 +1,350 @@
+.promo-banner {
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 130px 0;
+
+    background: #08131f;
+
+}
+
+.promo-bg {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        radial-gradient(circle at 20% 40%, rgba(0, 255, 220, .12), transparent 40%),
+
+        radial-gradient(circle at 80% 30%, rgba(0, 255, 170, .15), transparent 35%),
+
+        linear-gradient(135deg, #07111d, #0d1d2c);
+
+    animation: bgMove 10s linear infinite;
+
+}
+
+@keyframes bgMove {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+.light {
+
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    background: radial-gradient(rgba(0, 255, 220, .2), transparent);
+
+    top: -200px;
+
+    right: -100px;
+
+    animation: lightMove 8s infinite alternate;
+
+}
+
+@keyframes lightMove {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(-150px);
+
+    }
+
+}
+
+.promo-banner .container {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: relative;
+
+    z-index: 5;
+
+}
+
+.badge {
+
+    display: inline-block;
+
+    padding: 12px 28px;
+
+    border-radius: 30px;
+
+    background: #0ea68d22;
+
+    color: #0fd5b7;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+
+}
+
+.promo-content h2 {
+
+    font-size: 72px;
+
+    color: white;
+
+    line-height: 1.1;
+
+}
+
+.promo-content h2 span {
+
+    color: #12d4b3;
+
+}
+
+.promo-content p {
+
+    font-size: 24px;
+
+    color: #c5c5c5;
+
+    margin: 20px 0 40px;
+
+}
+
+.promo-btn {
+
+    padding: 18px 42px;
+
+    border-radius: 40px;
+
+    background: #12bfa2;
+
+    color: white;
+
+    font-weight: bold;
+
+    display: inline-block;
+
+    transition: .4s;
+
+}
+
+.promo-btn:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 40px rgba(18, 191, 162, .5);
+
+}
+
+.promo-image {
+
+    position: relative;
+
+    width: 520px;
+
+    height: 520px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.glasses {
+
+    width: 430px;
+
+    animation: float 5s ease-in-out infinite;
+
+    z-index: 10;
+
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-18px);
+
+    }
+
+}
+
+.circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: #0ed2b53b;
+
+    filter: blur(10px);
+
+}
+
+.one {
+
+    width: 360px;
+
+    height: 360px;
+
+}
+
+.two {
+
+    width: 480px;
+
+    height: 480px;
+
+    opacity: .2;
+
+}
+
+.discount-tag {
+
+    position: absolute;
+
+    top: 50px;
+
+    right: 10px;
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: #0fd5b7;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 34px;
+
+    font-weight: bold;
+
+    color: white;
+
+    animation: rotateTag 8s linear infinite;
+
+}
+
+@keyframes rotateTag {
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+.confetti {
+
+    position: absolute;
+
+    width: 14px;
+
+    height: 40px;
+
+    background: #f7b733;
+
+    animation: fall 5s linear infinite;
+
+}
+
+.c1 {
+
+    left: 20%;
+
+    animation-delay: 0s;
+
+}
+
+.c2 {
+
+    left: 80%;
+
+    animation-delay: 1s;
+
+}
+
+.c3 {
+
+    left: 60%;
+
+    animation-delay: 2s;
+
+}
+
+.c4 {
+
+    left: 35%;
+
+    animation-delay: 3s;
+
+}
+
+@keyframes fall {
+
+    0% {
+
+        transform: translateY(-250px) rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    30% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform: translateY(450px) rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}

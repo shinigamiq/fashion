@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fashion Store</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ===========================
+     CSS
+    =========================== -->
+
+    <link rel="stylesheet" href="assets/css/layout/responsive.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+
+            <button class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo/omar.png" alt="Logo">
+            </a>
+
+            <nav class="navbar">
+
+                <button class="close-menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <ul class="nav-links">
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#categories">Categories</a></li>
+
+                    <li><a href="#shop">Shop</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+            <div class="header-icons">
+
+                <div class="search-wrapper">
+
+                    <button class="search-toggle">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                    <div class="search-box">
+
+                        <input id="search-input" type="text" placeholder="Search products...">
+
+                        <div class="search-results"></div>
+
+                    </div>
+
+                </div>
+
+                <button class="icon-btn">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <a href="#" class="cart-icon">
+                    <button class="icon-btn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </a>
+
+
+                <button class="icon-btn">
+                    <i class="fa-regular fa-user"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+    <div class="menu-overlay"></div>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="container hero-container">
+
+            <!-- LEFT -->
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    New Collection 2026
+                </span>
+
+                <h1>
+                    Discover Your Perfect Style
+                </h1>
+
+                <p>
+                    Discover premium fashion made for comfort and elegance.
+                    Shop the latest arrivals with exclusive discounts.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#shop" class="btn">
+                        Shop Now
+                    </a>
+
+                    <a href="#featured" class="btn-outline">
+                        Explore
+                    </a>
+
+                </div>
+
+                <div class="hero-rating">
+
+                    <div class="stars">
+
+                        ★★★★★
+
+                    </div>
+
+                    <span>
+                        Trusted by 12,000+ customers
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="hero-image">
+
+                <div class="hero-circle"></div>
+
+                <!-- Floating Buyer Card -->
+                <div class="buyer-card">
+
+                    <h3>Newest Buyer</h3>
+
+                    <div class="buyer">
+                        <span class="avatar"></span>
+
+                        <div>
+                            <h4>Khaled M.</h4>
+                            <p>Bought Today</p>
+                        </div>
+                    </div>
+
+                    <div class="buyer">
+                        <span class="avatar"></span>
+
+                        <div>
+                            <h4>Omar M.</h4>
+                            <p>Bought Today</p>
+                        </div>
+                    </div>
+
+                    <div class="buyer">
+                        <span class="avatar"></span>
+
+                        <div>
+                            <h4>Joe M.</h4>
+                            <p>Bought Today</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <img class="main-image" src="assets/images/hero/model3 1.png" alt="Fashion Model">
+
+                <div class="floating-card sale-card">
+
+                    <h4>70% OFF</h4>
+
+                    <p>Summer Sale</p>
+
+                </div>
+
+                <div class="floating-card shipping-card">
+
+                    🚚 Free Shipping
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories" id="categories">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span>Categories</span>
+
+                <h2>Browse Categories</h2>
+
+            </div>
+
+            <div class="categories-grid">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured Products -->
+
+    <section class="featured-products" id="featured">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span>Featured</span>
+
+                <h2>Featured Products</h2>
+
+            </div>
+
+            <div class="slider-wrapper">
+
+                <button class="slider-btn prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="products-slider">
+
+                    <div class="products-track">
+
+                    </div>
+
+                </div>
+
+                <button class="slider-btn next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Banner -->
+
+    <section class="promo-banner">
+
+        <div class="promo-bg"></div>
+
+        <div class="light"></div>
+
+        <div class="container">
+
+            <div class="promo-content">
+
+                <span class="badge">
+                    ⚡ Summer Sale
+                </span>
+
+                <h2>
+                    Up To
+                    <span>70% Off</span>
+                </h2>
+
+                <p>
+                    All T-Shirts & Accessories
+                </p>
+
+                <a href="#" class="promo-btn">
+                    Explore More →
+                </a>
+
+            </div>
+
+            <div class="promo-image">
+
+                <div class="circle one"></div>
+                <div class="circle two"></div>
+
+                <img src="assets/images/banner/sungalsses.png" class="glasses">
+
+                <div class="discount-tag">
+
+                    70%
+
+                </div>
+
+                <span class="confetti c1"></span>
+                <span class="confetti c2"></span>
+                <span class="confetti c3"></span>
+                <span class="confetti c4"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- New Arrivals -->
+
+    <section class="new-arrivals" id="shop">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span>New Collection</span>
+
+                <h2 id="new-arrivals">New Arrivals</h2>
+
+                <p>Discover our latest products.</p>
+
+            </div>
+
+            <div class="arrival-filters">
+
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="men">Men</button>
+                <button class="filter-btn" data-category="women">Women</button>
+                <button class="filter-btn" data-category="shoes">Shoes</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+
+            </div>
+
+            <div class="arrival-grid"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="features">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span>Why Choose Us</span>
+
+                <h2>Shopping Made Better</h2>
+
+                <p>Everything you need for the perfect shopping experience.</p>
+
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+
+                    <h3>Free Shipping</h3>
+
+                    <p>Free delivery on all orders over $100 worldwide.</p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <h3>Secure Payment</h3>
+
+                    <p>Your payment information is fully encrypted.</p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-rotate-left"></i>
+                    </div>
+
+                    <h3>Easy Returns</h3>
+
+                    <p>30-day money back guarantee on every purchase.</p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <h3>24/7 Support</h3>
+
+                    <p>Our support team is always here whenever you need us.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!--trending collection-->
+
+    <section class="trending">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span>Trending</span>
+                <h2>Trending Collection</h2>
+                <p>Discover the hottest products this season.</p>
+            </div>
+
+            <div class="trending-grid">
+
+                <div class="trend-big">
+                    <img src="assets/images/trending/summersneakers.jpg" alt="">
+                    <div class="trend-overlay">
+                        <h3>Summer Sneakers</h3>
+                        <a href="#" class="btn">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="trend-small">
+                    <img src="assets/images/trending/b17.jpg" alt="">
+                </div>
+
+                <div class="trend-small">
+                    <img src="assets/images/trending/b18.jpg" alt="">
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--Customer Testimonials-->
+    <section class="testimonials">
+
+        <div class="container">
+
+            <div class="section-header">
+                <span>Testimonials</span>
+                <h2>What Our Customers Say</h2>
+                <p>Thousands of happy customers trust our products.</p>
+            </div>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Absolutely amazing quality. Shipping was fast and
+                        the shoes exceeded my expectations."
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/users/user1.jpg">
+
+                        <div>
+                            <h4>John Smith</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Absolutely amazing quality. Shipping was fast and
+                        the shoes exceeded my expectations."
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/users/user1.jpg">
+
+                        <div>
+                            <h4>John Smith</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        "Absolutely amazing quality. Shipping was fast and
+                        the shoes exceeded my expectations."
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/users/user1.jpg">
+
+                        <div>
+                            <h4>John Smith</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Repeat more cards -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!--Brand Partners-->
+
+    <div class="container">
+
+        <div class="section-header">
+            <span>Our Partners</span>
+            <h2>Trusted Brands</h2>
+        </div>
+
+        <div class="brands-slider">
+
+            <div class="brands-track">
+
+                <!-- First Set -->
+                <img src="assets/images/brands/nikelogo.png" alt="Nike">
+                <img src="assets/images/brands/adidaslogo.png" alt="Adidas">
+                <img src="assets/images/brands/pumalogo.png" alt="Puma">
+                <img src="assets/images/brands/newbalancelogo.png" alt="New Balance">
+                <img src="assets/images/brands/converselogo.png" alt="Converse">
+                <img src="assets/images/brands/vanslogo.png" alt="Vans">
+
+                <!-- Duplicate -->
+                <img src="assets/images/brands/nikelogo.png" alt="Nike">
+                <img src="assets/images/brands/adidaslogo.png" alt="Adidas">
+                <img src="assets/images/brands/pumalogo.png" alt="Puma">
+                <img src="assets/images/brands/newbalancelogo.png" alt="New Balance">
+                <img src="assets/images/brands/converselogo.png" alt="Converse">
+                <img src="assets/images/brands/vanslogo.png" alt="Vans">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+
+    <!--Social Gallery-->
+    <section class="instagram">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span>Follow Us</span>
+
+                <h2>Shop Our Instagram</h2>
+
+                <p>See how our community styles their favorite pieces.</p>
+
+            </div>
+
+            <div class="instagram-grid">
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/1.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/2.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/3.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/4.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/5.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+                <a href="#" class="insta-item">
+                    <img src="assets/images/instagram/6.jpg" alt="">
+                    <div class="overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- Newsletter -->
+
+    <section class="newsletter">
+
+        <div class="container">
+
+            <div class="newsletter-box">
+
+                <div class="newsletter-content">
+
+                    <span>Stay Updated</span>
+
+                    <h2>Get 20% Off Your First Order</h2>
+
+                    <p>
+                        Subscribe to our newsletter and receive exclusive offers,
+                        new arrivals, and fashion inspiration directly in your inbox.
+                    </p>
+
+                </div>
+
+                <form class="newsletter-form">
+
+                    <input type="email" placeholder="Enter your email address">
+
+                    <button type="submit">
+
+                        Subscribe
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- Footer -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <!-- Company -->
+                <div class="footer-column">
+
+                    <h2 class="footer-logo">Fashion<span>.</span></h2>
+
+                    <p>
+                        Discover premium fashion with timeless style.
+                        We bring you the latest trends with exceptional quality
+                        and worldwide shipping.
+                    </p>
+
+                    <div class="socials">
+
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+
+                    </div>
+
+                </div>
+
+                <!-- Shop -->
+
+                <div class="footer-column">
+
+                    <h3>Shop</h3>
+
+                    <ul class="footer-category-links">
+
+                        <li><a href="#" data-category="men">Men</a></li>
+                        <li><a href="#" data-category="women">Women</a></li>
+                        <li><a href="#" data-category="shoes">Shoes</a></li>
+                        <li><a href="#" data-category="accessories">Accessories</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Company -->
+
+                <div class="footer-column">
+
+                    <h3>Company</h3>
+
+                    <ul>
+
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Contact -->
+
+                <div class="footer-column">
+
+                    <h3>Contact</h3>
+
+                    <ul class="contact-info">
+
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Faiyum, EGYPT
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            +2011 01388276
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            support@fashion.com
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Fashion. All Rights Reserved.
+                </p>
+
+                <div class="payments">
+
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="cart-overlay"></div>
+
+    <aside class="cart">
+
+        <div class="cart-header">
+
+            <h2>Your Cart</h2>
+
+            <button class="close-cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <div class="cart-items">
+
+            <!-- JS will render items here -->
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>Subtotal</span>
+
+                <strong>$0.00</strong>
+
+            </div>
+
+            <button class="checkout-btn">
+
+                Checkout
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="quick-view-container"></div>
+
+
+
+
+    <script type="module" src="assets/js/mobileMenu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <script type="module" src="assets/js/app.js"></script>
+
+</body>
+
+</html>

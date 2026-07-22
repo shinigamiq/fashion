@@ -1,0 +1,72 @@
+.testimonials {
+
+    padding: 120px 0;
+
+    background: #f8fafc;
+
+}
+
+.testimonial-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+
+    gap: 30px;
+
+    margin-top: 60px;
+
+}
+
+.testimonial-card {
+
+    background: #fff;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .05);
+
+    transition: .4s;
+
+}
+
+.testimonial-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.stars {
+
+    color: #f4b400;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+
+}
+
+.customer {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 25px;
+
+}
+
+.customer img {
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}

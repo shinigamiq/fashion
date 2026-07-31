@@ -1,0 +1,79 @@
+.slider-wrapper {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.products-slider {
+
+    overflow: hidden;
+
+    width: 100%;
+
+}
+
+.products-track {
+
+    display: flex;
+
+    gap: 30px;
+
+    transition: transform .6s ease;
+
+}
+
+.products-track .product-card {
+
+    min-width: 300px;
+
+    flex-shrink: 0;
+
+}
+
+
+
+.slider-btn {
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #fff;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .08);
+
+    cursor: pointer;
+
+    position: absolute;
+
+    z-index: 5;
+
+    transition: .3s;
+
+}
+
+.slider-btn:hover {
+
+    transform: scale(1.1);
+
+}
+
+.prev {
+
+    left: -25px;
+
+}
+
+.next {
+
+    right: -25px;
+
+}

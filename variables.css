@@ -1,0 +1,75 @@
+:root {
+
+    /* =====================
+        COLORS
+    ===================== */
+
+    --primary: #00A991;
+    --primary-light: #32C6B0;
+
+    --secondary: #111827;
+
+    --text: #6B7280;
+
+    --white: #FFFFFF;
+
+    --background: #F8FAFC;
+
+    --border: #E5E7EB;
+
+    --success: #22C55E;
+
+    --danger: #EF4444;
+
+    --warning: #F59E0B;
+
+    /* =====================
+        TYPOGRAPHY
+    ===================== */
+
+    --font-family: 'Poppins', sans-serif;
+
+    --fs-xs: .8rem;
+    --fs-sm: .9rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.2rem;
+    --fs-xl: 2rem;
+    --fs-2xl: 3rem;
+    --fs-3xl: 4rem;
+
+    /* =====================
+        RADIUS
+    ===================== */
+
+    --radius-sm: 10px;
+    --radius-md: 18px;
+    --radius-lg: 28px;
+    --radius-xl: 40px;
+
+    /* =====================
+        SHADOWS
+    ===================== */
+
+    --shadow-sm: 0 8px 20px rgba(0, 0, 0, .05);
+    --shadow-md: 0 15px 30px rgba(0, 0, 0, .08);
+    --shadow-lg: 0 25px 60px rgba(0, 0, 0, .12);
+
+    /* =====================
+        SPACING
+    ===================== */
+
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 48px;
+    --space-6: 64px;
+    --space-7: 96px;
+
+    /* =====================
+        TRANSITIONS
+    ===================== */
+
+    --transition: .3s ease;
+
+}

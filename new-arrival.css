@@ -1,0 +1,58 @@
+.new-arrivals {
+    padding: 120px 0;
+}
+
+.arrival-filters {
+
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 50px 0;
+
+    flex-wrap: wrap;
+
+}
+
+.filter-btn {
+
+    padding: 12px 28px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #f3f3f3;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.filter-btn:hover {
+
+    transform: translateY(-3px);
+
+}
+
+.filter-btn.active {
+
+    background: #0fbf9f;
+
+    color: white;
+
+}
+
+.arrival-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+    align-items: start;
+
+}
